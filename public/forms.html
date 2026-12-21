@@ -7,12 +7,18 @@
   <!-- Contact Form -->
   <form name="contact" netlify netlify-honeypot="bot-field" hidden>
     <input type="hidden" name="form-name" value="contact" />
-    <input type="text" name="bot-field" />
-    <input type="text" name="name" />
-    <input type="email" name="email" />
-    <input type="text" name="company" />
-    <input type="text" name="service" />
-    <textarea name="message"></textarea>
+    <label for="bot-field">Don't fill this out</label>
+    <input type="text" id="bot-field" name="bot-field" />
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" />
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" />
+    <label for="company">Company</label>
+    <input type="text" id="company" name="company" />
+    <label for="service">What service interests you?</label>
+    <input type="text" id="service" name="service" />
+    <label for="message">Tell us about your project</label>
+    <textarea id="message" name="message"></textarea>
   </form>
 </body>
 </html>

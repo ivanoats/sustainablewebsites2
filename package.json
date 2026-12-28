@@ -90,7 +90,7 @@
     "lint-staged": "^17.7.0",
     "markdownlint-cli2": "^0.25.0",
     "prettier": "^3.10.3",
-    "storybook": "^10.4.6",
+    "storybook": "^11.1.0",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
   },
